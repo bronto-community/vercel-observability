@@ -117,7 +117,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "seconds",
   "aggregations": [
@@ -224,7 +225,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -331,7 +333,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -438,7 +441,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -539,7 +543,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -646,7 +651,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -753,7 +759,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -860,7 +867,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -961,7 +969,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1059,7 +1068,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -1160,7 +1170,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -1261,7 +1272,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1368,7 +1380,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1475,7 +1488,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1582,7 +1596,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1689,7 +1704,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1796,7 +1812,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -1903,7 +1920,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -2004,7 +2022,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -2111,7 +2130,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -2218,7 +2238,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -2319,7 +2340,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -2420,7 +2442,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -2527,7 +2550,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "seconds",
   "aggregations": [
@@ -2634,7 +2658,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -2741,7 +2766,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -2842,7 +2868,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -2943,7 +2970,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "milliseconds",
   "aggregations": [
@@ -3050,7 +3078,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -3157,7 +3186,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -3264,7 +3294,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -3365,7 +3396,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "milliseconds",
   "aggregations": [
@@ -3472,7 +3504,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -3578,7 +3611,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -3685,7 +3719,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "seconds",
   "aggregations": [
@@ -3792,7 +3827,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -3899,7 +3935,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -4006,7 +4043,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "count",
   "aggregations": [
@@ -4113,7 +4151,8 @@
    "inferenceHookSecretRefuseFamily",
    "inferenceHookSecretObserveFamily",
    "aiSdkMajorVersion",
-   "aiRequestedModel"
+   "aiRequestedModel",
+   "routerMemberEffort"
   ],
   "unit": "usd",
   "aggregations": [
@@ -4787,6 +4826,94 @@
    "p95",
    "p99",
    "stddev"
+  ]
+ },
+ {
+  "id": "vercel.drain_delivery.count",
+  "description": "Drain Delivery Attempts",
+  "dimensions": [
+   "drainId",
+   "deliveryHost",
+   "deliveryType",
+   "deliveryStatus",
+   "deliveryStatusCode",
+   "deliveryOutcome"
+  ],
+  "unit": "count",
+  "aggregations": [
+   "count"
+  ]
+ },
+ {
+  "id": "vercel.drain_delivery.duration_ms",
+  "description": "Drain Delivery Attempt Duration",
+  "dimensions": [
+   "drainId",
+   "deliveryHost",
+   "deliveryType",
+   "deliveryStatus",
+   "deliveryStatusCode",
+   "deliveryOutcome"
+  ],
+  "unit": "milliseconds",
+  "aggregations": [
+   "sum",
+   "avg",
+   "min",
+   "max",
+   "p75",
+   "p90",
+   "p95",
+   "p99",
+   "stddev"
+  ]
+ },
+ {
+  "id": "vercel.drain_delivery.event_count",
+  "description": "Drain Delivery Events",
+  "dimensions": [
+   "drainId",
+   "deliveryHost",
+   "deliveryType",
+   "deliveryStatus",
+   "deliveryStatusCode",
+   "deliveryOutcome"
+  ],
+  "unit": "count",
+  "aggregations": [
+   "sum"
+  ]
+ },
+ {
+  "id": "vercel.drain_delivery.finished.count",
+  "description": "Finished Drain Deliveries",
+  "dimensions": [
+   "drainId",
+   "deliveryHost",
+   "deliveryType",
+   "deliveryStatus",
+   "deliveryStatusCode",
+   "deliveryOutcome"
+  ],
+  "unit": "count",
+  "aggregations": [
+   "count"
+  ]
+ },
+ {
+  "id": "vercel.drain_delivery.finished.event_count",
+  "description": "Finished Drain Delivery Events",
+  "dimensions": [
+   "drainId",
+   "deliveryHost",
+   "deliveryType",
+   "deliveryStatus",
+   "deliveryStatusCode",
+   "deliveryOutcome"
+  ],
+  "unit": "count",
+  "aggregations": [
+   "sum"
   ]
  },
  {
